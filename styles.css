@@ -1,0 +1,140 @@
+:root {
+  --color1: #102e50;
+  --color2: #1f7d53;
+  --white: #fff8f8;
+  --black: #000000;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-size: 16px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--color1);
+  color: var(--white);
+}
+
+main {
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo-container {
+  width: 100%;
+  /* background-color: var(--white); */
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+.logo-container p,
+.logo-container i,
+.title-container h1 {
+  font-size: 2rem;
+  font-weight: bolder;
+  text-shadow: 2px 2px 4px var(--black);
+}
+
+.title-container h1 {
+  font-size: 2.5rem;
+}
+
+.palindrome-checker-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  gap: 20px;
+  background-color: var(--white);
+  border-radius: 15px;
+  box-shadow: 2px 2px 4px var(--black);
+}
+
+.palindrome-checker-container label,
+.palindrome-checker-container p {
+  color: var(--black);
+}
+
+.palindrome-checker-container span {
+  font-weight: bold;
+  font-style: italic;
+  color: var(--color1);
+  text-shadow: 0.5px 0.5px 2px var(--black);
+}
+
+.input-container {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  align-items: center;
+}
+
+.input-container input {
+  border: none;
+  border-bottom: 1.5px solid var(--color1);
+  padding: 10px;
+  background-color: var(--white);
+}
+
+.input-container button {
+  padding: 10px;
+  border: none;
+  background-color: var(--color1);
+  color: var(--white);
+  border-radius: 15px;
+  box-shadow: 1px 1px 2px var(--black);
+  cursor: pointer;
+}
+
+.input-container button:hover {
+  transform: scale(0.98);
+}
+
+.answer-message {
+  display: none;
+}
+
+.description-container {
+  width: 65%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  gap: 20px;
+  background-color: var(--color2);
+  border-radius: 15px;
+  box-shadow: 2px 2px 4px var(--black);
+}
+
+.description-container i {
+  font-size: 3rem;
+  color: yellow;
+}
+
+.description-container p {
+  font-size: 1.2rem;
+  color: var(--white);
+}
+
+.description-container p > span {
+  font-size: 1.2rem;
+  color: var(--color1);
+  font-weight: bold;
+  font-style: italic;
+  text-shadow: 1px 1px 2px var(--black);
+}
